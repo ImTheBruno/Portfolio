@@ -21,107 +21,54 @@ GitHub: [@ImTheBruno](https://github.com/ImTheBruno)
 
 ## Portfolio-Vorschau
 
-### page-01.png
+![Portfolio-Seite 1](preview/page-01.png)
 
-![page-01.png](preview/page-01.png)
+![Portfolio-Seite 2](preview/page-02.png)
 
-### page-02.png
+![Portfolio-Seite 3](preview/page-03.png)
 
-![page-02.png](preview/page-02.png)
+![Portfolio-Seite 4](preview/page-04.png)
 
-### page-03.png
+![Portfolio-Seite 5](preview/page-05.png)
 
-![page-03.png](preview/page-03.png)
+![Portfolio-Seite 6](preview/page-06.png)
 
-### page-04.png
+![Portfolio-Seite 7](preview/page-07.png)
 
-![page-04.png](preview/page-04.png)
+![Portfolio-Seite 8](preview/page-08.png)
 
-### page-05.png
+![Portfolio-Seite 9](preview/page-09.png)
 
-![page-05.png](preview/page-05.png)
+![Portfolio-Seite 10](preview/page-10.png)
 
-### page-06.png
+![Portfolio-Seite 11](preview/page-11.png)
 
-![page-06.png](preview/page-06.png)
+![Portfolio-Seite 12](preview/page-12.png)
 
-### page-07.png
+![Portfolio-Seite 13](preview/page-13.png)
 
-![page-07.png](preview/page-07.png)
+![Portfolio-Seite 14](preview/page-14.png)
 
-### page-08.png
+![Portfolio-Seite 15](preview/page-15.png)
 
-![page-08.png](preview/page-08.png)
+![Portfolio-Seite 16](preview/page-16.png)
 
-### page-09.png
+![Portfolio-Seite 17](preview/page-17.png)
 
-![page-09.png](preview/page-09.png)
+![Portfolio-Seite 18](preview/page-18.png)
 
-### page-10.png
+![Portfolio-Seite 19](preview/page-19.png)
 
-![page-10.png](preview/page-10.png)
+![Portfolio-Seite 20](preview/page-20.png)
 
-### page-11.png
+![Portfolio-Seite 21](preview/page-21.png)
 
-![page-11.png](preview/page-11.png)
+![Portfolio-Seite 22](preview/page-22.png)
 
-### page-12.png
+![Portfolio-Seite 23](preview/page-23.png)
 
-![page-12.png](preview/page-12.png)
+![Portfolio-Seite 24](preview/page-24.png)
 
-### page-13.png
+![Portfolio-Seite 25](preview/page-25.png)
 
-![page-13.png](preview/page-13.png)
-
-### page-14.png
-
-![page-14.png](preview/page-14.png)
-
-### page-15.png
-
-![page-15.png](preview/page-15.png)
-
-### page-16.png
-
-![page-16.png](preview/page-16.png)
-
-### page-17.png
-
-![page-17.png](preview/page-17.png)
-
-### page-18.png
-
-![page-18.png](preview/page-18.png)
-
-### page-19.png
-
-![page-19.png](preview/page-19.png)
-
-### page-20.png
-
-![page-20.png](preview/page-20.png)
-
-### page-21.png
-
-![page-21.png](preview/page-21.png)
-
-### page-22.png
-
-![page-22.png](preview/page-22.png)
-
-### page-23.png
-
-![page-23.png](preview/page-23.png)
-
-### page-24.png
-
-![page-24.png](preview/page-24.png)
-
-### page-25.png
-
-![page-25.png](preview/page-25.png)
-
-### page-26.png
-
-![page-26.png](preview/page-26.png)
-
+![Portfolio-Seite 26](preview/page-26.png)
